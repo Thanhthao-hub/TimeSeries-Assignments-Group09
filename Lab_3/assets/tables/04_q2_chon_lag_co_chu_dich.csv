@@ -1,0 +1,8 @@
+﻿Bộ lag,Số feature,Mô hình,MAE,RMSE,MAPE (%)
+24 lag (tham chiếu),24,Linear Regression,147.904,203.402,1.018
+24 lag (tham chiếu),24,XGBoost,142.785,194.144,0.985
+"24 lag + lag_48, lag_72, lag_168",27,Linear Regression,147.937,203.068,1.017
+"24 lag + lag_48, lag_72, lag_168",27,XGBoost,142.336,192.88,0.982
+24 lag + lag_48…lag_168 mỗi 24h,30,Linear Regression,147.938,202.959,1.017
+24 lag + lag_48…lag_168 mỗi 24h,30,XGBoost,143.41,193.886,0.99
+"168 lag (XGB 800 cây, colsample 0.4)",168,XGBoost,154.288,202.12,1.062

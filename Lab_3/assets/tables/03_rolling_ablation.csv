@@ -1,0 +1,7 @@
+﻿Mô hình,Bộ feature,MAE,RMSE,MAPE (%),Thời gian fit (s)
+Linear Regression,24 lag,147.904,203.402,1.018,0.132
+Random Forest,24 lag,136.944,189.799,0.941,70.341
+XGBoost,24 lag,142.785,194.144,0.985,4.839
+Linear Regression,24 lag + rolling,147.072,202.333,1.012,0.07
+Random Forest,24 lag + rolling,135.968,188.771,0.934,86.559
+XGBoost,24 lag + rolling,138.345,188.684,0.955,5.669

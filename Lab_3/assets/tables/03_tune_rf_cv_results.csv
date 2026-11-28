@@ -1,0 +1,6 @@
+﻿rank_test_score,param_max_depth,param_min_samples_leaf,param_max_features,MAE CV
+1,24,1,0.5,153.916
+2,16,2,0.5,155.65
+3,,5,0.8,156.969
+4,,1,0.3,160.094
+5,16,1,0.3,162.745

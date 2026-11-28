@@ -1,0 +1,31 @@
+﻿Tên biến,Nhóm,Công thức,Ý nghĩa
+lag_1,Lag feature,AEP_MW(t-1),Mức tiêu thụ điện cách thời điểm dự báo 1 giờ
+lag_2,Lag feature,AEP_MW(t-2),Mức tiêu thụ điện cách thời điểm dự báo 2 giờ
+lag_3,Lag feature,AEP_MW(t-3),Mức tiêu thụ điện cách thời điểm dự báo 3 giờ
+lag_4,Lag feature,AEP_MW(t-4),Mức tiêu thụ điện cách thời điểm dự báo 4 giờ
+lag_5,Lag feature,AEP_MW(t-5),Mức tiêu thụ điện cách thời điểm dự báo 5 giờ
+lag_6,Lag feature,AEP_MW(t-6),Mức tiêu thụ điện cách thời điểm dự báo 6 giờ
+lag_7,Lag feature,AEP_MW(t-7),Mức tiêu thụ điện cách thời điểm dự báo 7 giờ
+lag_8,Lag feature,AEP_MW(t-8),Mức tiêu thụ điện cách thời điểm dự báo 8 giờ
+lag_9,Lag feature,AEP_MW(t-9),Mức tiêu thụ điện cách thời điểm dự báo 9 giờ
+lag_10,Lag feature,AEP_MW(t-10),Mức tiêu thụ điện cách thời điểm dự báo 10 giờ
+lag_11,Lag feature,AEP_MW(t-11),Mức tiêu thụ điện cách thời điểm dự báo 11 giờ
+lag_12,Lag feature,AEP_MW(t-12),Mức tiêu thụ điện cách thời điểm dự báo 12 giờ
+lag_13,Lag feature,AEP_MW(t-13),Mức tiêu thụ điện cách thời điểm dự báo 13 giờ
+lag_14,Lag feature,AEP_MW(t-14),Mức tiêu thụ điện cách thời điểm dự báo 14 giờ
+lag_15,Lag feature,AEP_MW(t-15),Mức tiêu thụ điện cách thời điểm dự báo 15 giờ
+lag_16,Lag feature,AEP_MW(t-16),Mức tiêu thụ điện cách thời điểm dự báo 16 giờ
+lag_17,Lag feature,AEP_MW(t-17),Mức tiêu thụ điện cách thời điểm dự báo 17 giờ
+lag_18,Lag feature,AEP_MW(t-18),Mức tiêu thụ điện cách thời điểm dự báo 18 giờ
+lag_19,Lag feature,AEP_MW(t-19),Mức tiêu thụ điện cách thời điểm dự báo 19 giờ
+lag_20,Lag feature,AEP_MW(t-20),Mức tiêu thụ điện cách thời điểm dự báo 20 giờ
+lag_21,Lag feature,AEP_MW(t-21),Mức tiêu thụ điện cách thời điểm dự báo 21 giờ
+lag_22,Lag feature,AEP_MW(t-22),Mức tiêu thụ điện cách thời điểm dự báo 22 giờ
+lag_23,Lag feature,AEP_MW(t-23),Mức tiêu thụ điện cách thời điểm dự báo 23 giờ
+lag_24,Lag feature,AEP_MW(t-24),Mức tiêu thụ điện cách thời điểm dự báo 24 giờ
+rolling_mean_3,Rolling mean,"Mean[AEP_MW(t-3), ..., AEP_MW(t-1)]",Mức điện trung bình trong 3 giờ trước
+rolling_std_3,Rolling std,"Std[AEP_MW(t-3), ..., AEP_MW(t-1)]",Độ biến động của mức điện trong 3 giờ trước
+rolling_mean_24,Rolling mean,"Mean[AEP_MW(t-24), ..., AEP_MW(t-1)]",Mức điện trung bình trong 24 giờ trước
+rolling_std_24,Rolling std,"Std[AEP_MW(t-24), ..., AEP_MW(t-1)]",Độ biến động của mức điện trong 24 giờ trước
+rolling_mean_168,Rolling mean,"Mean[AEP_MW(t-168), ..., AEP_MW(t-1)]",Mức điện trung bình trong 168 giờ trước
+rolling_std_168,Rolling std,"Std[AEP_MW(t-168), ..., AEP_MW(t-1)]",Độ biến động của mức điện trong 168 giờ trước

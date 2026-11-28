@@ -1,0 +1,6 @@
+﻿A,B,MAE(A) − MAE(B) (MW),CI95 thấp,CI95 cao,Kết luận
+Random Forest (mặc định),XGBoost (mặc định),-2.37,-3.91,-0.77,A tốt hơn B
+XGBoost (mặc định),Linear Regression,-8.7,-11.42,-6.02,A tốt hơn B
+Random Forest (mặc định),Linear Regression,-11.07,-14.15,-7.99,A tốt hơn B
+XGBoost (đã tune),XGBoost (mặc định),-6.21,-6.92,-5.49,A tốt hơn B
+Random Forest (đã tune),Random Forest (mặc định),-0.19,-0.62,0.25,Không khác biệt có ý nghĩa

@@ -1,0 +1,8 @@
+﻿,MAE,RMSE,MAPE (%)
+XGBoost (đã tune),132.131,181.42,0.911
+Random Forest (đã tune),135.779,188.367,0.933
+Random Forest (mặc định),135.968,188.771,0.934
+XGBoost (mặc định),138.345,188.684,0.955
+Linear Regression,147.072,202.333,1.012
+Naive (lag_1),407.741,525.667,2.808
+Naive (lag_24),921.81,1221.642,6.249

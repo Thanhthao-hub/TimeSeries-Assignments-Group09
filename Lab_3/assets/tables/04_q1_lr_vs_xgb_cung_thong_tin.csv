@@ -1,0 +1,5 @@
+﻿Mô hình,MAPE h=1 (%),MAPE h=24 (%)
+Linear Regression (24 lag + lịch one-hot),0.972,5.368
+Linear Regression (24 lag),1.018,6.437
+XGBoost (24 lag + lịch),0.833,5.058
+XGBoost (24 lag),0.98,6.069

@@ -1,0 +1,4 @@
+,One-step MAPE (%),One-step MAE,Direct h=6 MAPE (%),Direct h=24 MAPE (%),Recursive h=24 MAPE (%)
+Linear Regression,1.02,148.07,3.91,6.43,6.39
+Random Forest,0.94,137.2,3.58,6.01,6.34
+XGBoost,0.97,140.38,3.62,6.12,6.44

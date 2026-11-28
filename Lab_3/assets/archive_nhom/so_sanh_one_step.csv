@@ -1,0 +1,6 @@
+,MAE,RMSE,MAPE (%)
+Naive (lag_1),407.57,525.53,2.81
+Naive (lag_24),921.12,1220.92,6.24
+Random Forest,137.2,190.11,0.94
+XGBoost,140.38,191.05,0.97
+Linear Regression,148.07,203.44,1.02

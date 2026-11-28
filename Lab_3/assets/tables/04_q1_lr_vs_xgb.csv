@@ -1,0 +1,3 @@
+﻿,MAE,RMSE,MAPE (%),Cải thiện MAPE của XGB so với LR (%)
+Linear Regression,147.904,203.402,1.018,
+XGBoost,142.785,194.144,0.985,3.208

@@ -1,0 +1,2 @@
+practice_4/data/raw/electricityloaddiagrams20112014.zip filter=lfs diff=lfs merge=lfs -text
+practice_4/data/raw/METR-LA.csv filter=lfs diff=lfs merge=lfs -text

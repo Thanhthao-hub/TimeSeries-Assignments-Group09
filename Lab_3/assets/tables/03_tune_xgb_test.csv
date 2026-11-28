@@ -1,0 +1,3 @@
+﻿,MAE,RMSE,MAPE (%)
+XGBoost mặc định,138.345,188.684,0.955
+XGBoost đã tune,132.131,181.42,0.911
