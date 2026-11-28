@@ -18,7 +18,7 @@ Notebook chính **`lab1_description.ipynb`** gồm 6 bài: (1) ACF/PACF, (2) Whi
 ```
 Lab_1/
   assets/figure/          12 hình 01–12 (trích từ notebook)
-  data/raw/               airline-passengers.csv (không sửa)
+  data/raw/               airline-passengers.csv
   data/preprocessed/      airline-passengers_clean.csv (do processed.py sinh ra)
   models/
   utils/processed.py      tiền xử lý + in lại số liệu chính của notebook
